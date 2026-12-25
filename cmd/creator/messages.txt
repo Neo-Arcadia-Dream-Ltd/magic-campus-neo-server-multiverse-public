@@ -1,0 +1,94 @@
+local|Bản cục bộ|Local|本地版|Local|स्थानीय
+feesTitle|Doanh thu & hoa hồng|Revenue & commission|收入与佣金|Ingresos y comisiones|आय और कमीशन
+library|Thư viện asset|Asset library|资源库|Biblioteca de recursos|संसाधन लाइब्रेरी
+serversTitle|Máy chủ của bạn|Your servers|你的服务器|Tus servidores|आपके सर्वर
+worlds|máy chủ|servers|台服务器|servidores|सर्वर
+files|asset|assets|项资源|recursos|संसाधन
+account|tài khoản|account|个账户|cuenta|खाता
+servers|Máy chủ|Servers|服务器|Servidores|सर्वर
+assets|Asset|Assets|资源|Recursos|संसाधन
+fees|Doanh thu|Revenue|收入|Ingresos|आय
+ledger|ĐỐI SOÁT|SETTLEMENT|对账|LIQUIDACIÓN|हिसाब
+all|Toàn tài khoản|Account totals|账户合计|Total de la cuenta|पूरे खाते का योग
+year|Năm|Year|年份|Año|वर्ष
+show|Xem năm|View year|查看|Ver año|वर्ष देखें
+eligible|Doanh thu đủ điều kiện|Eligible revenue|符合条件的收入|Ingresos computables|पात्र आय
+commission|Hoa hồng|Commission|佣金|Comisión|कमीशन
+remaining|Còn lại|Remaining|余额|Restante|शेष
+noLedger|Chưa có bảng đối soát hợp lệ. Số liệu tính thử không ghi vào doanh thu thực.|No valid statement yet. Estimates do not affect actual revenue.|暂无有效对账单。试算不影响实际收入。|No hay un extracto válido. La simulación no afecta a los ingresos reales.|अभी कोई मान्य विवरण नहीं है। अनुमान वास्तविक आय को नहीं बदलता।
+bands|Cộng doanh thu của tất cả server và asset theo năm dương lịch. Mỗi mức chỉ áp dụng cho phần doanh thu trong bậc đó.|Revenue is combined across all servers and assets each calendar year. Each rate applies only within its tier.|按自然年汇总所有服务器和资源的收入。仅对各档内的收入应用相应费率。|Se suman todos los servidores y recursos por año natural. Cada tarifa se aplica solo a su tramo.|हर कैलेंडर वर्ष में सभी सर्वर और संसाधनों की आय जोड़ी जाती है। हर दर केवल अपने स्तर पर लगती है।
+preview|MÔ PHỎNG|ESTIMATE|试算|SIMULACIÓN|अनुमान
+calculator|Tính thử hoa hồng|Commission calculator|佣金计算器|Calculadora de comisiones|कमीशन कैलकुलेटर
+annual|Doanh thu năm|Annual revenue|年收入|Ingresos anuales|वार्षिक आय
+calculate|Tính thử|Calculate|计算|Calcular|गणना करें
+neoFee|Hoa hồng Neo|Neo commission|Neo 佣金|Comisión de Neo|Neo कमीशन
+net|Chủ server nhận|Creator share|服主所得|Parte del creador|सर्वर मालिक का हिस्सा
+tier|Bậc|Tier|档位|Tramo|स्तर
+rate|Tỷ lệ|Rate|费率|Tasa|दर
+base|Chịu phí|Base|计费金额|Base|आधार
+tax|Chưa tính thuế khấu trừ, tạm giữ hoặc phí riêng.|Before withholding, reserves or other fees.|未扣除预扣税、暂扣款或其他费用。|Antes de retenciones, reservas u otros cargos.|कर कटौती, रोकी गई राशि और अन्य शुल्क से पहले।
+workspace|KHÔNG GIAN LÀM VIỆC|WORKSPACE|工作区|ESPACIO DE TRABAJO|कार्यक्षेत्र
+mine|Server của tôi|My servers|我的服务器|Mis servidores|मेरे सर्वर
+connections|kết nối|connections|连接|conexiones|कनेक्शन
+start|Hãy tạo máy chủ đầu tiên để bắt đầu thêm nội dung.|Create a server to start adding content.|创建服务器后即可添加内容。|Crea un servidor para añadir contenido.|सामग्री जोड़ने के लिए सर्वर बनाएँ।
+create|Tạo máy chủ|Create server|创建服务器|Crear servidor|सर्वर बनाएँ
+go|CẤU HÌNH GO · MONOLITH|GO CONFIG · MONOLITH|Go 配置 · 单体|CONFIGURACIÓN GO · MONOLITO|Go कॉन्फ़िगरेशन · मोनोलिथ
+edit|Chỉnh sửa máy chủ|Edit server|编辑服务器|Editar servidor|सर्वर बदलें
+new|Tạo máy chủ mới|New server|新建服务器|Nuevo servidor|नया सर्वर
+name|Tên máy chủ|Server name|服务器名称|Nombre del servidor|सर्वर का नाम
+example|Ví dụ: Học viện Ánh Trăng|Example: Moon Academy|例如：月光学院|Ejemplo: Academia Lunar|उदाहरण: चंद्र अकादमी
+capacity|Kết nối tối đa|Connection limit|连接上限|Máximo de conexiones|अधिकतम कनेक्शन
+chunk|Gói RTMP (byte)|RTMP chunk (bytes)|RTMP 分块（字节）|Bloque RTMP (bytes)|RTMP खंड (बाइट)
+level|Mức nhật ký|Log level|日志级别|Nivel de registro|लॉग स्तर
+info|Thông tin|Info|信息|Información|जानकारी
+warn|Cảnh báo|Warning|警告|Advertencia|चेतावनी
+debug|Gỡ lỗi|Debug|调试|Depuración|डीबग
+draft|Lưu cấu hình cho máy chủ Go. Thao tác này chưa khởi chạy game hay mở kết nối cho người chơi.|Saves the Go configuration without starting the game or accepting players.|仅保存 Go 配置，不会启动游戏或允许玩家连接。|Guarda la configuración de Go sin iniciar el juego ni admitir jugadores.|केवल Go सेटिंग्स सहेजी जाएँगी। गेम शुरू नहीं होगा और खिलाड़ी जुड़ नहीं पाएँगे।
+save|Lưu cấu hình|Save settings|保存设置|Guardar ajustes|सेटिंग्स सहेजें
+download|Tải .env|Download .env|下载 .env|Descargar .env|.env डाउनलोड करें
+manage|Quản lý asset|Manage assets|管理资源|Gestionar recursos|संसाधन प्रबंधन
+check|KIỂM TRA TRÙNG · SHA-256|DUPLICATE CHECK · SHA-256|查重 · SHA-256|DUPLICADOS · SHA-256|डुप्लिकेट जाँच · SHA-256
+policy|Bản chia sẻ trùng nội dung phải rẻ hơn tất cả bản chia sẻ hiện có. Tệp Private chỉ được so trong cùng tài khoản.|Identical shared files must cost less than every existing shared copy. Private files are checked within your account only.|相同的共享资源必须低于所有现有共享副本的价格。私有文件只在本账户内查重。|Un duplicado compartido debe ser más barato que todas las copias compartidas. Los privados se comparan solo en tu cuenta.|साझा प्रति की कीमत सभी मौजूदा साझा प्रतियों से कम होनी चाहिए। निजी फ़ाइलें केवल आपके खाते में जाँची जाती हैं।
+scan|Quét lại kho asset|Rescan library|重新扫描资源库|Volver a escanear|फिर से जाँचें
+uploadTitle|Tải asset lên máy chủ|Upload an asset|上传资源|Subir recurso|संसाधन अपलोड करें
+file|PNG, JPEG, GIF, JSON, MP3 hoặc OGG · tối đa 20 MiB|PNG, JPEG, GIF, JSON, MP3 or OGG · up to 20 MiB|PNG、JPEG、GIF、JSON、MP3 或 OGG · 最大 20 MiB|PNG, JPEG, GIF, JSON, MP3 u OGG · máximo 20 MiB|PNG, JPEG, GIF, JSON, MP3 या OGG · अधिकतम 20 MiB
+upload|Tải lên|Upload|上传|Subir|अपलोड करें
+saved|Đã lưu|Saved|已保存|Guardados|सहेजे गए
+month|/tháng|/month|/月|/mes|/माह
+free|Miễn phí|Free|免费|Gratis|निःशुल्क
+update|Lưu thay đổi|Save changes|保存更改|Guardar cambios|बदलाव सहेजें
+original|Tải bản gốc|Download original|下载原件|Descargar original|मूल फ़ाइल डाउनलोड करें
+empty|Chưa có asset trên máy chủ này.|No assets on this server yet.|此服务器尚无资源。|Este servidor aún no tiene recursos.|इस सर्वर पर अभी कोई संसाधन नहीं है।
+offline|Giá lưu trên máy chạy Studio. Chưa kết nối thu tiền hoặc phát hành cho người chơi.|Prices are stored in Studio. Payments and publishing are not connected.|价格保存在 Studio 中，尚未接入支付和发布。|Studio guarda los precios. Los pagos y la publicación aún no están conectados.|कीमतें Studio में सहेजी जाती हैं। भुगतान और प्रकाशन अभी जुड़े नहीं हैं।
+none|Chưa có máy chủ|No servers yet|暂无服务器|Sin servidores|अभी कोई सर्वर नहीं है
+before|Tạo máy chủ để tải asset lên|Create a server to upload assets|创建服务器以上传资源|Crea un servidor para subir recursos|अपलोड करने के लिए सर्वर बनाएँ
+pricing|Hình thức sử dụng|Pricing|定价|Precio|मूल्य
+sell|Thu phí|Sell|出售|Vender|बेचें
+amount|Giá mỗi tháng (USD) · 0,20 đến 20|Monthly price (USD) · 0.20 to 20|每月价格（美元）· 0.20 至 20|Precio mensual (USD) · 0,20 a 20|मासिक मूल्य (USD) · 0.20 से 20
+rights|Quyền đối với asset · chọn một|Asset rights · choose one|资源权利 · 单选|Derechos del recurso · elige uno|अधिकार · एक चुनें
+domain|Tài nguyên thuộc phạm vi công cộng. Tại Mỹ, phần do AI tự tạo không có sáng tạo của con người không được bảo hộ bản quyền. Phần do con người sáng tạo và tác phẩm có sẵn vẫn có thể được bảo hộ.|Public domain material. In the US, purely AI-generated material without human authorship is not copyrightable. Human contributions and pre-existing works may still be protected.|公有领域资源。在美国，完全由 AI 生成且无人类创作的部分不受版权保护。人类创作部分和已有作品仍可能受保护。|Material de dominio público. En EE. UU., lo generado solo por IA sin autoría humana no tiene protección de autor. Las aportaciones humanas y obras previas pueden seguir protegidas.|सार्वजनिक डोमेन। अमेरिका में बिना मानवीय रचनात्मक योगदान के केवल AI से बनी सामग्री पर कॉपीराइट नहीं मिलता। मानवीय योगदान और पहले से बनी कृतियाँ संरक्षित हो सकती हैं।
+own|Tôi sở hữu bản quyền tài nguyên này.|I own the copyright to this asset.|我拥有此资源的版权。|Soy titular de los derechos de autor.|इस सामग्री का कॉपीराइट मेरे पास है।
+resell|Chủ sở hữu đã cho phép tôi phân phối và bán lại tài nguyên này.|The rights holder has authorized me to distribute and resell this asset.|权利人已授权我分发和转售此资源。|El titular me ha autorizado a distribuir y revender este recurso.|अधिकार धारक ने मुझे इसे वितरित और पुनः बेचने की अनुमति दी है।
+pledge|Tôi cam kết lời khai trên là đúng sự thật và tôi chịu trách nhiệm về lời khai của mình.|I certify that my declaration above is true and accept responsibility for it.|我确认以上声明属实，并对本人的声明负责。|Declaro que la información anterior es veraz y asumo la responsabilidad de mi declaración.|मैं पुष्टि करता हूँ कि ऊपर दी गई जानकारी सत्य है और इसकी ज़िम्मेदारी मेरी है।
+private|Riêng tư · chỉ tài khoản của bạn xem được, không thể bán.|Only your account can view this asset. Selling is disabled.|仅你的账户可见，不可出售。|Solo tu cuenta puede ver este recurso. No se puede vender.|केवल आपका खाता इसे देख सकता है। बिक्री बंद है।
+missing|Chưa khai báo|Not declared|未声明|Sin declarar|घोषणा नहीं की गई
+language|Ngôn ngữ|Language|语言|Idioma|भाषा
+push|Gửi lên Neo|Send to Neo|发送至 Neo|Enviar a Neo|Neo पर भेजें
+sent|Neo đã nhận bản gửi.|Neo received the upload.|Neo 已收到。|Neo recibió el envío.|Neo को फ़ाइल मिली।
+failed|Neo chưa nhận được bản gửi. Kiểm tra kết nối và quyền tài khoản.|Upload not confirmed. Check connectivity and account access.|未确认上传。请检查连接和账户权限。|Envío sin confirmar. Comprueba la conexión y los permisos.|अपलोड की पुष्टि नहीं हुई। कनेक्शन और अनुमति जाँचें।
+b1|1.000 USD đầu|First $1,000|首 1,000 美元|Primeros 1.000 USD|पहले $1,000
+b2|1.000 – 2.000 USD|$1,000 – $2,000|1,000 – 2,000 美元|1.000 – 2.000 USD|$1,000 – $2,000
+b3|2.000 – 3.000 USD|$2,000 – $3,000|2,000 – 3,000 美元|2.000 – 3.000 USD|$2,000 – $3,000
+b4|Trên 3.000 USD|Over $3,000|超过 3,000 美元|Más de 3.000 USD|$3,000 से ऊपर
+success|Đã lưu thay đổi.|Changes saved.|更改已保存。|Cambios guardados.|बदलाव सहेजे गए।
+scanned|Đã kiểm tra %d asset bằng SHA-256. Có %d bản trùng. Không xóa tệp.|SHA-256 checked %d assets. Duplicates: %d. No files deleted.|SHA-256 已检查 %d 项资源。重复 %d 项。未删除文件。|SHA-256 verificó %d recursos. Duplicados: %d. Sin eliminaciones.|SHA-256 ने %d संसाधन जाँचे। डुप्लिकेट: %d। कोई फ़ाइल नहीं हटाई गई।
+duplicate|Bản trùng phải rẻ hơn mức thấp nhất hiện tại. Không thể thêm bản Private trùng trong cùng tài khoản.|Duplicates must beat the lowest price. Private duplicates in this account are blocked.|重复资源必须低于最低价。同一账户不得重复上传私有资源。|El duplicado debe costar menos que el mínimo. No se permiten duplicados privados en la cuenta.|डुप्लिकेट की कीमत सबसे कम कीमत से भी कम होनी चाहिए। खाते में निजी प्रतियाँ दोहराना मना है।
+invalid|Không thể xử lý. Kiểm tra dữ liệu và quyền truy cập.|Unable to process. Check your input and access.|无法处理，请检查数据和权限。|Revisa los datos y permisos.|डेटा और अनुमति जाँचें।
+badFee|Giá mỗi asset phải từ 0,20 đến 20 USD/tháng.|Prices must be $0.20–20 per month.|价格须为每月 0.20 至 20 美元。|El precio debe ser de 0,20 a 20 USD al mes.|मूल्य $0.20 से $20 प्रति माह होना चाहिए।
+badData|Dữ liệu đối soát không hợp lệ. Kiểm tra payments.json.|Invalid ledger. Check payments.json.|对账数据无效。请检查 payments.json。|Revisa payments.json.|payments.json जाँचें।
+badMoney|Số tiền USD không hợp lệ hoặc quá hai chữ số thập phân.|Enter USD with up to two decimal places.|请输入最多两位小数的美元金额。|Usa dólares con dos decimales como máximo.|अधिकतम दो दशमलव अंक दर्ज करें।
+badFile|Tệp trống, quá 20 MiB hoặc sai định dạng.|Empty file, over 20 MiB or invalid format.|文件为空、超过 20 MiB 或格式有误。|Archivo vacío, mayor de 20 MiB o formato incorrecto.|फ़ाइल खाली है, 20 MiB से बड़ी है या गलत प्रारूप में है।
+badConfirm|Bạn cần xác nhận lời khai trước khi tải lên.|Confirm your declaration before uploading.|请先确认声明。|Confirma tu declaración antes de subir.|अपलोड से पहले घोषणा की पुष्टि करें।
+badClaim|Chọn đúng một loại quyền đối với asset.|Select exactly one rights category.|请选择一种权利类型。|Elige una sola categoría de derechos.|एक अधिकार श्रेणी चुनें।
+badPrivate|Asset Private không được bán hoặc đặt giá.|Private assets cannot be priced or sold.|私有资源不可定价出售。|Los recursos privados no se pueden vender.|निजी संसाधन बेचे नहीं जा सकते।
+badSettings|Kiểm tra tên, giới hạn kết nối và cấu hình máy chủ.|Check the name, connection limit and server settings.|检查名称、连接上限和服务器设置。|Revisa el nombre, límite de conexiones y ajustes.|नाम, कनेक्शन सीमा और सेटिंग्स जाँचें।

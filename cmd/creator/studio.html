@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Creator Studio · Neo Multiverse</title><link rel="stylesheet" href="/style.css"><script defer src="/privacy.js"></script></head>
+<body>
+<header><div class="bar"><a class="brand" href="/"><svg width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#6747ef"/><path d="M10 29V11L29 29V11" stroke="white" stroke-width="4" stroke-linejoin="round"/><circle cx="20" cy="10" r="2" fill="#c4fe98"/></svg>Neo Multiverse</a><span class="sub">Creator Studio</span><span class="account">{{if eq .Account "local"}}{{t "local"}}{{else}}{{.Account}}{{end}}</span>
+<form class="languages"><input type="hidden" name="tab" value="{{.Tab}}">{{with .Current}}<input type="hidden" name="id" value="{{.ID}}">{{end}}
+<select name="lang" aria-label="{{t "language"}}">{{range languages}}<option value="{{.Code}}" {{if eq .Code lang}}selected{{end}}>{{.Name}}</option>{{end}}</select>
+<button class="quiet" aria-label="{{t "language"}}">✓</button></form></div></header>
+<main>
+<section class="hero">
+<svg viewBox="0 0 660 200" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+<defs><linearGradient id="peak" x2=".8" y2="1"><stop stop-color="#ecdeff"/><stop offset="1" stop-color="#8d75ec"/></linearGradient><linearGradient id="sky"><stop stop-color="#332978"/><stop offset="1" stop-color="#8860df"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H660V200H0z"/>
+<circle cx="455" cy="100" r="79" fill="#ffe4b5"/><circle cx="455" cy="100" r="95" fill="none" stroke="#ffffff40"/>
+<path fill="#aa93f2" d="M0 200L165 108 230 154 335 55 446 151 558 63 660 118V200Z"/>
+<path fill="url(#peak)" d="M120 200L310 83 354 115 412 47 546 200Z"/><path fill="#7161d4" d="M412 47L449 141 390 120 342 200H568Z"/>
+<path fill="#ffefdc" d="M356 112L412 47 464 98 420 79 405 98 399 83Z"/>
+<path fill="#4f43ad" d="M0 200L182 154 251 180 315 142 429 200 578 90 660 132V200Z"/>
+<path fill="#292366" d="M94 200L231 169 340 200 499 166 602 121 660 156V200Z"/>
+<g fill="#fff"><path d="M232 36l3 10 10 3-10 3-3 10-3-10-10-3 10-3ZM579 26l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/><circle cx="165" cy="84" r="2"/><circle cx="305" cy="26" r="2"/><circle cx="632" cy="60" r="2"/></g></svg>
+<div><small>MAGIC CAMPUS NEO</small><h1>{{if eq .Tab "fees"}}{{t "feesTitle"}}{{else if eq .Tab "assets"}}{{t "library"}}{{else}}{{t "serversTitle"}}{{end}}</h1>
+<p>{{len .Servers}} {{t "worlds"}}　·　{{.Count}} {{t "files"}}　·　1 {{t "account"}}</p></div></section>
+{{$id := ""}}{{with .Current}}{{$id = .ID}}{{end}}
+<nav><a class="{{if eq .Tab "servers"}}on{{end}}" href="/?id={{$id}}">{{t "servers"}}</a><a class="{{if eq .Tab "assets"}}on{{end}}" href="/?tab=assets&id={{$id}}">{{t "assets"}}</a><a class="{{if eq .Tab "fees"}}on{{end}}" href="/?tab=fees&id={{$id}}">{{t "fees"}}</a></nav>
+{{if .Notice}}<aside role="status">{{.Notice}}</aside>{{end}}{{if .Error}}<aside role="alert">{{.Error}}</aside>{{end}}
+{{if eq .Tab "fees"}}
+<div class="grid fees">
+<section class="card"><small>{{t "ledger"}} · {{.Year}}</small><h2>{{t "all"}}</h2>
+<form class="row"><input type="hidden" name="tab" value="fees"><input type="hidden" name="id" value="{{$id}}"><input aria-label="{{t "year"}}" name="year" type="number" value="{{.Year}}" min="2000" required><button class="quiet">{{t "show"}}</button></form>
+{{if .Connected}}<p>{{t "eligible"}}</p><strong>{{usd .Actual.Gross}}</strong><p>{{t "commission"}} {{usd .Actual.Fee}}</p><b>{{t "remaining"}} {{usd .Actual.Net}}</b>{{else}}<p>{{t "noLedger"}}</p>{{end}}
+<hr><p>{{t "bands"}}</p></section>
+<section class="card"><small>{{t "preview"}}</small><h2>{{t "calculator"}}</h2>
+<form><input type="hidden" name="tab" value="fees"><input type="hidden" name="id" value="{{$id}}"><input type="hidden" name="year" value="{{.Year}}"><label>{{t "annual"}} (USD)</label><div class="row"><input aria-label="{{t "annual"}}" inputmode="decimal" name="gross" value="{{.Input}}" required><button>{{t "calculate"}}</button></div></form>
+<div class="totals"><div>{{t "neoFee"}}<strong>{{usd .Preview.Fee}}</strong></div><div>{{t "net"}}<strong>{{usd .Preview.Net}}</strong></div></div>
+<div class="scroll"><table><thead><tr><th>{{t "tier"}}</th><th>{{t "rate"}}</th><th>{{t "base"}}</th><th>{{t "commission"}}</th></tr></thead><tbody>{{range .Preview.Bands}}<tr><td>{{translate .Label}}</td><td>{{.Rate}}%</td><td>{{usd .Base}}</td><td>{{usd .Fee}}</td></tr>{{end}}</tbody></table></div><p>{{t "tax"}}</p></section></div>
+{{else}}
+<div class="grid">
+<section class="card list"><small>{{t "workspace"}}</small><h2>{{t "mine"}}</h2>
+{{range .Servers}}<a class="world {{if eq .ID $id}}chosen{{end}}" href="/?tab={{$.Tab}}&id={{.ID}}"><span class="cube">◇</span><div><b>{{.Name}}</b><div>{{.Capacity}} {{t "connections"}} · {{len .Assets}} {{t "files"}}</div></div></a>{{else}}<p>{{t "start"}}</p>{{end}}
+<a class="button quiet" href="/?new=1">＋ {{t "create"}}</a></section>
+{{if eq .Tab "servers"}}
+<section class="card"><small>{{t "go"}}</small>
+<h2>{{if .Current}}{{t "edit"}}{{else}}{{t "new"}}{{end}}</h2>
+<form method="post" action="{{if .Current}}/edit{{else}}/create{{end}}">
+<input type="hidden" name="id" value="{{$id}}">
+<label>{{t "name"}}<input name="name" placeholder="{{t "example"}}" maxlength="48" required value="{{with .Current}}{{.Name}}{{end}}"></label>
+<div class="pair"><label>{{t "capacity"}}<input name="capacity" type="number" min="1" max="10000" required value="{{with .Current}}{{.Capacity}}{{else}}500{{end}}"></label>
+<label>{{t "chunk"}}<select name="chunk"><option {{if and .Current (eq .Current.Chunk 1024)}}selected{{end}}>1024</option><option {{if or (not .Current) (eq .Current.Chunk 4096)}}selected{{end}}>4096</option><option {{if and .Current (eq .Current.Chunk 8192)}}selected{{end}}>8192</option></select></label></div>
+<label>{{t "level"}}<select name="level"><option value="info">{{t "info"}}</option><option value="warn" {{if and .Current (eq .Current.Log "warn")}}selected{{end}}>{{t "warn"}}</option><option value="debug" {{if and .Current (eq .Current.Log "debug")}}selected{{end}}>{{t "debug"}}</option></select></label>
+<p>{{t "draft"}}</p>
+<div class="row"><button>{{if .Current}}{{t "save"}}{{else}}{{t "create"}}{{end}}</button>{{if .Current}}<a class="button quiet" href="/config?id={{$id}}">{{t "download"}}</a><a href="/?tab=assets&id={{$id}}">{{t "manage"}} →</a>{{end}}</div></form>{{if and .CanSend .Current}}<form class="send" action="/send" method="post"><input type="hidden" name="id" value="{{$id}}"><button class="quiet">{{t "push"}}</button></form>{{end}}</section>
+{{else}}
+<section class="card">
+<small>{{t "check"}}</small>
+<p>{{t "policy"}}</p>
+{{if eq .Account "local"}}<form method="post" action="/scan"><button class="quiet">{{t "scan"}}</button></form>{{end}}
+<hr>{{with .Current}}<small>{{.Name}}</small><h2>{{t "uploadTitle"}}</h2>
+<form method="post" enctype="multipart/form-data" action="/upload"><input type="hidden" name="id" value="{{.ID}}">
+<label class="picker">{{t "file"}}<input type="file" name="file" accept=".png,.jpg,.jpeg,.gif,.json,.mp3,.ogg" required></label>
+<input type="hidden" name="locale" value="{{lang}}">
+<fieldset class="rights"><legend>{{t "rights"}}</legend>
+<label><input type="radio" name="rights" value="Public Domain" required><span><b>Public Domain</b>{{t "domain"}}</span></label>
+<a class="source" href="https://www.copyright.gov/newsnet/2025/1060.html" target="_blank" rel="noreferrer">U.S. Copyright Office ↗</a>
+<label><input type="radio" name="rights" value="My copyright" required><span><b>My copyright</b>{{t "own"}}</span></label>
+<label><input type="radio" name="rights" value="Resell Copyright" required><span><b>Resell Copyright</b>{{t "resell"}}</span></label>
+</fieldset>
+{{template "pricing" blank}}
+<label class="check"><input type="checkbox" name="confirm" value="yes" required>{{t "pledge"}}</label>
+<button>{{t "upload"}}</button></form><hr>
+<h2>{{t "saved"}} ({{len .Assets}})</h2>
+{{range .Assets}}<details><summary>{{.Name}} · {{size .Size}} · {{if .Private}}Private{{else if .Price}}{{usd .Price}}{{t "month"}}{{else}}{{t "free"}}{{end}}</summary>
+<p>{{with .Declaration}}{{.Category}} · {{.AcceptedAt.Format "2006-01-02 15:04 UTC"}}<br>{{.Statement}}{{else}}{{t "missing"}}{{end}}</p>
+<p>SHA-256<br><samp>{{.SHA256}}</samp></p>
+<form action="/price" method="post"><input type="hidden" name="id" value="{{$id}}"><input type="hidden" name="file" value="{{.ID}}">{{template "pricing" .}}<div class="row"><button>{{t "update"}}</button><a href="/asset?id={{$id}}&file={{.ID}}">{{t "original"}}</a></div></form>{{if and $.CanSend .Declaration}}<form class="send" action="/send" method="post"><input type="hidden" name="id" value="{{$id}}"><input type="hidden" name="file" value="{{.ID}}"><button class="quiet">{{t "push"}}</button></form>{{end}}</details>{{else}}<p>{{t "empty"}}</p>{{end}}
+<p>{{t "offline"}}</p>
+{{else}}<h2>{{t "none"}}</h2><a href="/?new=1">{{t "before"}} →</a>{{end}}</section>
+{{end}}</div>{{end}}
+<footer>Neo Arcadia Dream Ltd.　/　Neo Multiverse Creator Studio</footer></main></body></html>
+{{define "pricing"}}
+<input type="hidden" name="visibility" value="explicit">
+<label class="check"><input type="checkbox" name="private" value="1" {{if .Private}}checked{{end}}><span><b>Private</b> · {{t "private"}}</span></label>
+<fieldset class="prices" {{if .Private}}disabled{{end}}><legend>{{t "pricing"}}</legend><label><input type="radio" name="billing" value="free" {{if not .Price}}checked{{end}}> {{t "free"}}</label><label><input type="radio" name="billing" value="paid" {{if .Price}}checked{{end}}> {{t "sell"}}</label>
+<label class="amount">{{t "amount"}}<input name="price" inputmode="decimal" placeholder="0.20 – 20.00" {{if .Price}}value="{{decimal .Price}}"{{end}}></label></fieldset>{{end}}

@@ -1,0 +1,50 @@
+GIẤY PHÉP NGHIÊN CỨU VÀ TRIỂN KHAI TRÊN NEO MULTIVERSE
+Magic Campus Neo Server Multiverse · Phiên bản 1.0 · Dự thảo
+
+1. Phạm vi
+
+Neo Arcadia Dream Ltd. (“Công ty”) cấp quyền đối với bản kết hợp Magic
+Campus Neo Server Multiverse (“Bản Neo”) trong phạm vi quyền của Công ty,
+bao gồm phần bổ sung độc quyền được nhận diện tại THIRD-PARTY-NOTICES.md.
+Giấy phép này áp dụng khi Công ty phát hành và người dùng chấp thuận
+phiên bản tương ứng. Quyền chưa cấp được bảo lưu trong giới hạn pháp luật.
+
+Mã MCGame gốc và thành phần bên thứ ba tiếp tục theo giấy phép tương ứng.
+Bạn vẫn có thể tách, dùng, sửa, triển khai và phân phối chúng theo các quyền
+đã nhận, kể cả ngoài Neo Multiverse. Xem licenses/Apache-2.0.txt và
+THIRD-PARTY-NOTICES.md. Điều khoản này không thay đổi những quyền đó.
+
+2. Nghiên cứu và tạo server
+
+Người dùng được cấp quyền không độc quyền, không chuyển nhượng để đọc,
+sao chép nội bộ, sửa đổi, biên dịch Bản Neo và tạo server của riêng mình.
+Được kiểm thử riêng trên máy cục bộ trong môi trường cô lập, dùng dữ liệu
+thử, không mở cho người chơi, không thu tiền và không dùng client chính thức
+trừ khi Công ty cấp quyền riêng. Có thể giữ bản sao lưu phục vụ mục đích này.
+
+3. Triển khai
+
+Chỉ được vận hành Bản Neo hoặc bản sửa đổi còn chứa phần độc quyền cho
+người chơi trên dịch vụ Neo Multiverse do Công ty cung cấp, qua tài khoản
+và server được Công ty kích hoạt. Điều này áp dụng cả server miễn phí,
+thử nghiệm có người chơi và server chỉ dành cho người được mời. Không
+được tự host trên máy riêng, VPS hoặc nền tảng khác ngoài thử nghiệm tại
+mục 2. Đăng ký tên server hoặc dùng cổng thanh toán Neo không biến máy
+chủ bên ngoài thành một triển khai được phép.
+
+Chỉ được kết nối client chính thức, phát hành nội dung và kiếm tiền theo
+thỏa thuận chủ server tại COMPANY-TERMS.md. Không cấp quyền sao chép hay
+phân phối client. Không bán lại, công bố, cấp phép lại hoặc cung cấp bản
+sao phần độc quyền cho bên khác nếu chưa được Công ty đồng ý bằng văn bản.
+Không dùng khóa, tài khoản hoặc thương hiệu của Công ty để làm cho server
+ngoài nền tảng có vẻ được Công ty phê duyệt.
+
+4. Quyền của người dùng và chấm dứt
+
+Quyền với nội dung riêng của bạn được quy định tại COMPANY-TERMS.md.
+Giấy phép này không chuyển giao quyền tác giả của bạn cho Công ty.
+Nếu vi phạm nghiêm trọng không được khắc phục trong thời hạn hợp lý đã
+thông báo, Công ty có thể chấm dứt quyền dùng phần độc quyền. Khi đó,
+ngừng dùng và xóa các bản sao phần này trừ bản phải lưu theo luật.
+Quyền xử lý rủi ro khẩn cấp và quyết toán xem COMPANY-TERMS.md.
+Quyền theo giấy phép độc lập và quyền bắt buộc theo luật vẫn được giữ.
